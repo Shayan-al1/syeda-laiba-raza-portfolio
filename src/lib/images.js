@@ -25,12 +25,10 @@ import nm2 from '../assets/work/nm2.jpg';
 import nm3 from '../assets/work/nm3.jpg';
 import nm5 from '../assets/work/nm5.jpg';
 import nm6 from '../assets/work/nm6.jpg';
-import n01 from '../assets/work/n01.jpg';
 import n02 from '../assets/work/n02.jpg';
 import n03 from '../assets/work/n03.jpg';
 import n04 from '../assets/work/n04.jpg';
 import n05 from '../assets/work/n05.jpg';
-import n06 from '../assets/work/n06.jpg';
 import n07 from '../assets/work/n07.jpg';
 import n08 from '../assets/work/n08.jpg';
 import n09 from '../assets/work/n09.jpg';
@@ -48,10 +46,8 @@ import n20 from '../assets/work/n20.jpg';
 import n21 from '../assets/work/n21.jpg';
 import n22 from '../assets/work/n22.jpg';
 import n23 from '../assets/work/n23.jpg';
-import n24 from '../assets/work/n24.jpg';
 import n27 from '../assets/work/n27.jpg';
 import n28 from '../assets/work/n28.jpg';
-import n29 from '../assets/work/n29.jpg';
 import n30 from '../assets/work/n30.jpg';
 import n31 from '../assets/work/n31.jpg';
 import n32 from '../assets/work/n32.jpg';
@@ -102,12 +98,10 @@ export const IMG = {
   nm3: { src: nm3, w: 1400, h: 989 },
   nm5: { src: nm5, w: 1400, h: 989 },
   nm6: { src: nm6, w: 1400, h: 989 },
-  n01: { src: n01, w: 619, h: 1100 },
   n02: { src: n02, w: 619, h: 1100 },
   n03: { src: n03, w: 619, h: 1100 },
   n04: { src: n04, w: 825, h: 1100 },
   n05: { src: n05, w: 825, h: 1100 },
-  n06: { src: n06, w: 768, h: 1024 },
   n07: { src: n07, w: 825, h: 1100 },
   n08: { src: n08, w: 825, h: 1100 },
   n09: { src: n09, w: 825, h: 1100 },
@@ -125,10 +119,8 @@ export const IMG = {
   n21: { src: n21, w: 900, h: 900 },
   n22: { src: n22, w: 825, h: 1100 },
   n23: { src: n23, w: 900, h: 900 },
-  n24: { src: n24, w: 825, h: 1100 },
   n27: { src: n27, w: 870, h: 1122 },
   n28: { src: n28, w: 684, h: 1122 },
-  n29: { src: n29, w: 576, h: 1024 },
   n30: { src: n30, w: 619, h: 1100 },
   n31: { src: n31, w: 800, h: 1100 },
   n32: { src: n32, w: 619, h: 1100 },
