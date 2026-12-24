@@ -1,6 +1,24 @@
-# Syeda Laiba Raza – fashion portfolio
+# Syeda Laiba Raza: fashion portfolio
 
-React + Vite + Tailwind CSS, animated with GSAP (ScrollTrigger, ScrollToPlugin), with a Three.js runway.
+The first version of my portfolio site for fashion designer Syeda Laiba Raza, designed like a show. A curtain opens onto a 3D runway where her finished dresses stand under spotlights, followed by the process and design files behind them.
+
+**Live site:** [syeda-laiba-raza-portfolio.vercel.app](https://syeda-laiba-raza-portfolio.vercel.app)<br>
+**Newer version:** [Syeda-Laiba-Portfolio-2.0](https://github.com/Shayan-al1/Syeda-Laiba-Portfolio-2.0)
+
+## Highlights
+
+- **Curtain intro and 3D runway:** a scroll-driven Three.js scene with a custom shader curtain and spotlit looks
+- **Process:** follows a design from its early stages to the finished dress as you scroll
+- **Design files:** each piece opens with its details and pictures
+- **Archive:** filter work by category and open any picture large
+- **Built for phones too:** full-screen menu and swipeable tab rows
+- **Accessibility:** reduced-motion support
+
+## Tech stack
+
+React, Three.js, GSAP (ScrollTrigger, ScrollToPlugin) and Tailwind CSS, built with Vite and deployed on Vercel.
+
+Designed and built by [Shayan Ali](https://shayan-ali-seven.vercel.app/).
 
 ## Run it on your computer
 
